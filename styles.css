@@ -394,10 +394,13 @@ a {
 }
 
 .editor-pill-card img {
-  width: 44px;
-  height: 44px;
-  border-radius: 6px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
   object-fit: cover;
+  object-position: 50% 24%;
+  border: 1.5px solid rgba(255, 255, 255, 0.22);
+  flex-shrink: 0;
 }
 
 .editor-pill-text strong {
@@ -1347,6 +1350,7 @@ a {
   width: 100%;
   aspect-ratio: 3 / 3.7;
   object-fit: cover;
+  object-position: 50% 24%;
 }
 
 .portrait-meta {

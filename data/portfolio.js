@@ -17,7 +17,7 @@ window.PORTFOLIO_DATA = {
     heroSummary:
       "Cinematic editing for creators, founders, and real estate brands — talking head, property walkthroughs, and short-form cut for retention.",
     heroPoster: "./assets/hero-suite.jpg",
-    portrait: "./assets/hero-suite.jpg",
+    portrait: "./assets/shiv-portrait.jpg",
     portraitSpec: "editor_master.mov",
     aboutStatement:
       "Same name on every credit. That's just how I work. Focused on cutting talking-head videos, luxury real estate tours, and high-retention reels.",
