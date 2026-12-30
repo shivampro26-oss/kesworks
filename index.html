@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kesworks — Shiv Procha | Video Editor &amp; Colourist</title>
+  <meta
+    name="description"
+    content="Film-grade video editing portfolio: Talking Head YouTube edits, Real Estate walkthroughs, Short-Form Reels, and Colour Grading."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Top Scroll Progress Line -->
+  <div class="scroll-progress-bar" id="scroll-progress-bar" aria-hidden="true"></div>
+
+  <!-- Floating Bottom-Left Dock (Reference Pattern) -->
+  <div class="floating-dock" id="floating-dock">
+    <button
+      type="button"
+      class="dock-menu-btn"
+      id="dock-menu-btn"
+      aria-expanded="false"
+      aria-controls="dock-drawer"
+      aria-label="Open section navigation"
+    >
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <line x1="4" y1="8" x2="20" y2="8"></line>
+        <line x1="4" y1="16" x2="15" y2="16"></line>
+      </svg>
+    </button>
+    <a href="#book" class="dock-cta-pill">
+      <span class="dock-rec-dot" aria-hidden="true"></span>
+      <span>Book a call</span>
+    </a>
+
+    <nav class="dock-drawer" id="dock-drawer" aria-label="Quick sections" hidden>
+      <a href="#top">00 · Opening Reel</a>
+      <a href="#talking-head">01 · Talking Head</a>
+      <a href="#real-estate">02 · Real Estate</a>
+      <a href="#commercial-reels">03 · Commercial &amp; Reels</a>
+      <a href="#short-form">04 · Short-Form Reel</a>
+      <a href="#services">05 · Services</a>
+      <a href="#about">06 · About Me</a>
+      <a href="#rates">07 · Rates</a>
+      <a href="#book">08 · Booking</a>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- 00 · HERO — Full-bleed Cinema Monitor + NLE Ruler Grid -->
+    <section class="cinema-hero" id="top">
+      <div class="hero-backdrop" id="hero-backdrop">
+        <img src="./assets/hero-suite.jpg" alt="Editing suite monitor background" id="hero-bg-img" />
+        <div class="hero-vignette" aria-hidden="true"></div>
+      </div>
+
+      <!-- Vertical NLE Timeline Gridlines -->
+      <div class="nle-grid-overlay" aria-hidden="true">
+        <div class="nle-col"><span>00:00</span></div>
+        <div class="nle-col"><span>00:30</span></div>
+        <div class="nle-col"><span>01:00</span></div>
+        <div class="nle-col"><span>02:00</span></div>
+      </div>
+
+      <div class="container hero-stage">
+        <div class="hero-top-row">
+          <div class="rec-indicator">
+            <span class="rec-dot" aria-hidden="true"></span>
+            <span id="hero-rec-tc">REC 00:14:08:00</span>
+          </div>
+          <span class="hero-location" id="hero-location">Rampura Phul, Bathinda · Remote</span>
+        </div>
+
+        <div class="hero-center-row">
+          <div class="hero-services-col" data-reveal>
+            <span class="cal-tag">(00) — SERVICES</span>
+            <ul class="hero-services-list" id="hero-services-list"></ul>
+            <span class="cal-sub">(EST. 2026 — REEL V2.4)</span>
+          </div>
+
+          <div class="hero-right-col" data-reveal>
+            <button type="button" class="editor-pill-card" id="hero-reel-trigger">
+              <img src="./assets/hero-suite.jpg" alt="Editor preview" id="hero-card-thumb" />
+              <div class="editor-pill-text">
+                <strong>Hey, I'm <span id="hero-editor-name">Shiv</span></strong>
+                <span id="hero-editor-role">Editor &amp; Colourist</span>
+              </div>
+              <span class="editor-play-circle" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="7,5 19,12 7,19"></polygon>
+                </svg>
+              </span>
+            </button>
+
+            <p class="hero-manifesto" id="hero-summary">
+              Cinematic editing for creators, founders, and real estate brands — talking head, property walkthroughs, and short-form cut for retention.
+            </p>
+          </div>
+        </div>
+
+        <div class="hero-wordmark-wrap" id="hero-wordmark-wrap">
+          <h1 class="hero-wordmark" id="hero-wordmark">Kesworks</h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- Centered 9:16 Niche Sections (6 rounded cards each) -->
+    <div id="work-sections"></div>
+
+    <!-- 02 · EDITED FOR — Client Marquee + Scroll-Count Metrics -->
+    <section class="clients-chapter" id="clients">
+      <div class="container cal-bar">
+        <div class="cal-side"><span class="cal-tick"></span><span>(02) — EDITED FOR</span></div>
+        <span class="cal-plus">+</span>
+        <div class="cal-side cal-right"><span class="cal-tick"></span><span>00:02:00:00</span></div>
+      </div>
+
+      <div class="container">
+        <p class="marquee-kicker">CLIENTS — 2021–2026</p>
+      </div>
+
+      <div class="marquee-viewport" aria-label="Client collaborations">
+        <div class="marquee-track" id="marquee-track"></div>
+      </div>
+
+      <div class="container">
+        <div class="ruler-ticks" aria-hidden="true"></div>
+        <div class="metrics-grid" id="metrics-grid"></div>
+      </div>
+    </section>
+
+    <!-- 03 · SHORT-FORM REELS — Sticky iPhone + Split Typography -->
+    <section class="short-form-track" id="short-form" aria-label="Short form reels showcase">
+      <div class="short-form-sticky">
+        <div class="container cal-bar">
+          <div class="cal-side"><span class="cal-tick"></span><span>(03) — SHORT-FORM REELS</span></div>
+          <span class="cal-plus">+</span>
+          <div class="cal-side cal-right"><span class="cal-tick"></span><span id="sf-timecode">00:03:00:00</span></div>
+        </div>
+
+        <div class="container sf-stage">
+          <div class="sf-word sf-word-left" id="sf-word-left" aria-hidden="true">Short</div>
+
+          <div class="reel-phone-wrap">
+            <div class="iphone-bezel">
+              <!-- Titanium Hardware Side Buttons -->
+              <span class="iphone-btn iphone-btn-action" aria-hidden="true"></span>
+              <span class="iphone-btn iphone-btn-vol-up" aria-hidden="true"></span>
+              <span class="iphone-btn iphone-btn-vol-down" aria-hidden="true"></span>
+              <span class="iphone-btn iphone-btn-power" aria-hidden="true"></span>
+              <!-- Subtle Titanium Antenna Bands -->
+              <span class="iphone-antenna ant-tl" aria-hidden="true"></span>
+              <span class="iphone-antenna ant-tr" aria-hidden="true"></span>
+              <span class="iphone-antenna ant-bl" aria-hidden="true"></span>
+              <span class="iphone-antenna ant-br" aria-hidden="true"></span>
+
+              <div class="iphone-inner-gasket">
+                <div class="iphone-screen" id="iphone-screen">
+                  <!-- iOS Status Bar + Photorealistic Dynamic Island -->
+                  <div class="iphone-status-bar" aria-hidden="true">
+                    <span class="ios-time" id="ios-live-time">9:41</span>
+                    <div class="iphone-dynamic-island">
+                      <span class="island-sensor"></span>
+                      <span class="island-camera"></span>
+                    </div>
+                    <div class="ios-status-icons">
+                      <svg width="14" height="10" viewBox="0 0 18 12" fill="currentColor">
+                        <rect x="0" y="7" width="3" height="5" rx="0.8"></rect>
+                        <rect x="4.5" y="5" width="3" height="7" rx="0.8"></rect>
+                        <rect x="9" y="2.5" width="3" height="9.5" rx="0.8"></rect>
+                        <rect x="13.5" y="0" width="3" height="12" rx="0.8"></rect>
+                      </svg>
+                      <svg width="13" height="10" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+                        <path d="M1.5 4.2C5.2 0.8 10.8 0.8 14.5 4.2"></path>
+                        <path d="M4.2 7C6.4 5 9.6 5 11.8 7"></path>
+                        <circle cx="8" cy="10" r="1.2" fill="currentColor" stroke="none"></circle>
+                      </svg>
+                      <span class="ios-battery"><span class="ios-battery-fill"></span></span>
+                    </div>
+                  </div>
+
+                  <div class="reel-media-layer" id="reel-media-layer">
+                    <img src="./assets/cut-commercial.jpg" alt="Short form reel frame" class="reel-still" id="reel-still" />
+                    <video id="reel-video" class="reel-video" autoplay playsinline loop muted preload="metadata" hidden></video>
+                  </div>
+
+                  <div class="iphone-glass-sheen" aria-hidden="true"></div>
+                  <div class="reel-scrim-top" aria-hidden="true"></div>
+                  <div class="reel-scrim-bottom" aria-hidden="true"></div>
+
+                <div class="reel-top-chrome">
+                  <button type="button" class="reel-chrome-btn" id="reel-play-btn" aria-label="Play or pause reel" title="Play / Pause">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <line x1="12" y1="5" x2="12" y2="19"></line>
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                    </svg>
+                  </button>
+                  <div class="reel-tabs-mock" aria-hidden="true">
+                    <span class="is-on">Reels</span>
+                    <span>Friends</span>
+                  </div>
+                  <button type="button" class="reel-chrome-btn reel-sound-btn" id="reel-mute-btn" aria-pressed="false" aria-label="Unmute reel audio" title="Toggle sound">
+                    <svg id="reel-sound-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                      <line x1="23" y1="9" x2="17" y2="15"></line>
+                      <line x1="17" y1="9" x2="23" y2="15"></line>
+                    </svg>
+                  </button>
+                </div>
+
+                <div class="reel-actions-rail">
+                  <button type="button" class="reel-action-btn" id="reel-like-btn" aria-pressed="false" aria-label="Like reel">
+                    <svg class="action-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path>
+                    </svg>
+                    <span id="reel-likes-label">48.2k</span>
+                  </button>
+
+                  <button type="button" class="reel-action-btn" id="reel-comment-btn" aria-expanded="false" aria-controls="reel-comments-sheet" aria-label="Open comments">
+                    <svg class="action-svg" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.5 8.6 8.6 0 0 1-3.9-.9L3 21l1.9-5.7A8.4 8.4 0 0 1 4 11.5 8.4 8.4 0 0 1 12.5 3 8.4 8.4 0 0 1 21 11.5z"></path>
+                    </svg>
+                    <span id="reel-comments-label">612</span>
+                  </button>
+
+                  <button type="button" class="reel-action-btn" id="reel-share-btn" aria-label="Share reel">
+                    <svg class="action-svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M22 2L11 13"></path>
+                      <path d="M22 2L15 22L11 13L2 9L22 2Z"></path>
+                    </svg>
+                    <span id="reel-shares-label">1.2k</span>
+                  </button>
+
+                  <button type="button" class="reel-action-btn" id="reel-save-btn" aria-pressed="false" aria-label="Bookmark reel">
+                    <svg class="action-svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+                    </svg>
+                  </button>
+
+                  <button type="button" class="reel-action-btn" id="reel-more-btn" aria-label="More reel options">
+                    <svg class="action-svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <circle cx="12" cy="5" r="1.5"></circle>
+                      <circle cx="12" cy="12" r="1.5"></circle>
+                      <circle cx="12" cy="19" r="1.5"></circle>
+                    </svg>
+                  </button>
+                </div>
+
+                <div class="reel-bottom-meta">
+                  <div class="reel-handle" id="reel-handle">@maison.veldt</div>
+                  <p class="reel-caption" id="reel-caption">Autumn drop — shot cold, graded warm</p>
+                </div>
+
+                <div class="reel-comments-backdrop" id="reel-comments-backdrop" hidden></div>
+                <div class="reel-comments-sheet" id="reel-comments-sheet" role="dialog" aria-label="Reel comments" hidden>
+                  <div class="sheet-header">
+                    <div class="sheet-handle-bar" aria-hidden="true"></div>
+                    <span>Comments</span>
+                    <button type="button" class="sheet-close-btn" id="sheet-close-btn" aria-label="Close comments">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                      </svg>
+                    </button>
+                  </div>
+                  <div class="sheet-list" id="sheet-comments-list"></div>
+                </div>
+
+                <div class="reel-toast" id="reel-toast" hidden>Link copied</div>
+                <div class="iphone-home-indicator" aria-hidden="true"></div>
+              </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sf-word sf-word-right" id="sf-word-right" aria-hidden="true">Form</div>
+        </div>
+
+        <div class="container sf-bottom-rail">
+          <span>EDITOR · COLOURIST</span>
+          <span id="sf-runtime">RUNTIME — 0:15</span>
+          <span>RATIO — 9:16</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · SERVICES — Alternating Scroll-Reveal Rows -->
+    <section class="chapter" id="services">
+      <div class="container cal-bar">
+        <div class="cal-side"><span class="cal-tick"></span><span>(04) — SERVICES</span></div>
+        <span class="cal-plus">+</span>
+        <div class="cal-side cal-right"><span class="cal-tick"></span><span>00:04:00:00</span></div>
+      </div>
+
+      <div class="container services-rows" id="services-rows"></div>
+    </section>
+
+    <!-- 05 · ABOUT ME — Portrait + Rolling Credits + Socials -->
+    <section class="chapter" id="about">
+      <div class="container cal-bar">
+        <div class="cal-side"><span class="cal-tick"></span><span>(05) — ABOUT</span></div>
+        <span class="cal-plus">+</span>
+        <div class="cal-side cal-right"><span class="cal-tick"></span><span>00:05:00:00</span></div>
+      </div>
+
+      <div class="container">
+        <h2 class="about-headline blur-reveal" data-scroll-reveal>
+          One editor, end to end.<br /><span class="muted">Every cut, every frame.</span>
+        </h2>
+
+        <div class="about-stage">
+          <div class="about-portrait-col" data-scroll-reveal>
+            <div class="signature-wrap" aria-hidden="true">
+              <svg viewBox="0 0 220 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                <path d="M18 48 C 34 10, 52 10, 56 46 C 64 26, 86 24, 92 42 C 98 28, 122 28, 128 42 C 138 22, 168 20, 204 38" />
+              </svg>
+            </div>
+            <div class="portrait-box">
+              <img src="./assets/hero-suite.jpg" alt="Editor portrait" id="about-portrait" />
+              <div class="portrait-meta">
+                <span><span class="rec-dot-sm"></span><span id="portrait-spec">editor_master.mov</span></span>
+                <span>4K · 24 FPS</span>
+              </div>
+            </div>
+
+            <div class="about-socials-row" id="about-socials"></div>
+          </div>
+
+          <div class="credits-roll" id="credits-roll"></div>
+        </div>
+
+        <p class="about-statement blur-reveal" id="about-statement" data-scroll-reveal></p>
+      </div>
+    </section>
+
+    <!-- 06 · RATES — Clear Packages -->
+    <section class="chapter" id="rates">
+      <div class="container cal-bar">
+        <div class="cal-side"><span class="cal-tick"></span><span>(06) — RATES</span></div>
+        <span class="cal-plus">+</span>
+        <div class="cal-side cal-right"><span class="cal-tick"></span><span>00:06:00:00</span></div>
+      </div>
+
+      <div class="container">
+        <h2 class="chapter-lead blur-reveal" data-scroll-reveal>
+          Clear rates up front<br /><span class="muted">no surprises later</span>
+        </h2>
+
+        <div class="rate-ruler">
+          <span>RATE CARD — 2026</span>
+          <span>USD · EX VAT</span>
+        </div>
+
+        <div class="rates-list" id="rates-list"></div>
+      </div>
+    </section>
+
+    <!-- 07 · CLIENT REVIEWS — Interactive Review Switcher -->
+    <section class="chapter" id="reviews">
+      <div class="container cal-bar">
+        <div class="cal-side"><span class="cal-tick"></span><span>(07) — CLIENT REVIEWS</span></div>
+        <span class="cal-plus">+</span>
+        <div class="cal-side cal-right"><span class="cal-tick"></span><span>00:07:00:00</span></div>
+      </div>
+
+      <div class="container reviews-stage" data-scroll-reveal>
+        <blockquote class="review-quote" id="review-quote"></blockquote>
+        <div class="review-footer">
+          <div>
+            <strong id="review-author"></strong>
+            <span id="review-role"></span>
+          </div>
+          <div class="review-controls">
+            <span class="review-counter" id="review-counter">01 / 03</span>
+            <button type="button" class="round-arrow-btn" id="review-prev" aria-label="Previous review">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button type="button" class="round-arrow-btn" id="review-next" aria-label="Next review">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 · BOOKING — Brief Builder -->
+    <section class="chapter" id="book">
+      <div class="container cal-bar">
+        <div class="cal-side"><span class="cal-tick"></span><span>(08) — BOOKING</span></div>
+        <span class="cal-plus">+</span>
+        <div class="cal-side cal-right"><span class="cal-tick"></span><span>END OF REEL — 00:08:00:00</span></div>
+      </div>
+
+      <div class="container booking-container">
+        <h2 class="booking-headline blur-reveal" data-scroll-reveal>
+          Let’s make something<br /><span class="muted">people actually finish</span>
+        </h2>
+
+        <div class="slots-indicator" id="slots-indicator"></div>
+
+        <form class="numbered-brief-form" id="brief-form" novalidate>
+          <div class="num-field">
+            <label for="client-name"><span class="num-tag">01</span> NAME</label>
+            <input type="text" id="client-name" name="name" placeholder="Your name or studio" required />
+          </div>
+
+          <div class="num-field">
+            <label for="client-email"><span class="num-tag">02</span> EMAIL</label>
+            <input type="email" id="client-email" name="email" placeholder="you@studio.com" required />
+          </div>
+
+          <div class="num-field">
+            <label for="project-type"><span class="num-tag">03</span> PROJECT</label>
+            <select id="project-type" name="project">
+              <option value="Talking Head / YouTube">Talking Head / YouTube</option>
+              <option value="Real Estate Walkthrough">Real Estate Walkthrough</option>
+              <option value="Short-Form Retainer">Short-Form Retainer</option>
+              <option value="Commercial Spot">Commercial Spot</option>
+            </select>
+          </div>
+
+          <div class="num-field">
+            <label for="project-notes"><span class="num-tag">04</span> THE BRIEF</label>
+            <textarea
+              id="project-notes"
+              name="notes"
+              rows="3"
+              placeholder="Footage volume, reference links, deadline — and the one metric that matters."
+            ></textarea>
+          </div>
+
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+
+          <div class="brief-submit-row">
+            <button type="submit" class="btn-vermilion">Send the brief</button>
+            <button type="button" class="btn-subtle" id="copy-brief-btn">Copy brief text</button>
+            <span class="or-write">or write <a href="mailto:hello@kesworks.studio" id="direct-email">hello@kesworks.studio</a></span>
+          </div>
+
+          <div class="brief-output" id="brief-output" hidden>
+            <div class="brief-output-head">
+              <span>READY TO SEND</span>
+              <a href="#" id="brief-mailto">Open in Email App</a>
+            </div>
+            <pre id="brief-preview"></pre>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 09 · CINEMA FOOTER -->
+  <footer class="cinema-footer">
+    <div class="container">
+      <div class="footer-metrics-strip" id="footer-metrics-strip"></div>
+
+      <div class="footer-columns">
+        <div>
+          <span class="cal-tag">(00) — STUDIO</span>
+          <p class="footer-bio" id="footer-bio"></p>
+        </div>
+        <div>
+          <span class="cal-tag">(01) — NAVIGATION</span>
+          <ul class="footer-nav">
+            <li><a href="#talking-head">Talking Head</a></li>
+            <li><a href="#real-estate">Real Estate</a></li>
+            <li><a href="#short-form">Reels</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#book">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="cal-tag">(02) — CONNECT</span>
+          <p class="footer-loc" id="footer-location"></p>
+          <p class="footer-hours" id="footer-hours"></p>
+          <div class="footer-social-icons" id="footer-social-icons"></div>
+        </div>
+      </div>
+
+      <div class="footer-ruler" aria-hidden="true">
+        <span>+ 00:00</span>
+        <span>+ 03:00</span>
+        <span>+ 06:00</span>
+        <span>+ 09:00</span>
+        <span>+ 12:00</span>
+      </div>
+
+      <div class="footer-giant-brand" id="footer-giant-brand">Kesworks</div>
+
+      <div class="footer-bottom-bar">
+        <span>© 2026 <span id="footer-copy-brand">Kesworks</span></span>
+        <a href="#top" class="back-to-top">Back To Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cinematic Blur Spotlight Backdrop (lifts clicked 9:16 card directly above blur) -->
+  <div class="spotlight-backdrop" id="spotlight-backdrop" aria-hidden="true" hidden></div>
+  <button type="button" class="spotlight-close-btn" id="spotlight-close-btn" aria-label="Close focused video" hidden>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <line x1="18" y1="6" x2="6" y2="18"></line>
+      <line x1="6" y1="6" x2="18" y2="18"></line>
+    </svg>
+  </button>
+
+  <!-- Cinematic 16:9 Rounded Blur Spotlight (for "Hey, I'm Shiv" showreel box) -->
+  <div class="hero-spotlight" id="hero-spotlight" role="dialog" aria-modal="true" aria-label="16:9 showreel player" hidden>
+    <video id="hero-spotlight-video" playsinline loop hidden></video>
+    <iframe id="hero-spotlight-iframe" allow="autoplay; fullscreen" allowfullscreen title="Showreel" hidden></iframe>
+    <img id="hero-spotlight-img" src="./assets/hero-suite.jpg" alt="Kesworks 16:9 showreel preview" hidden />
+  </div>
+
+  <script src="./data/portfolio.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
