@@ -457,12 +457,5 @@ window.PORTFOLIO_DATA = {
       author: "Rohan Kapoor",
       role: "DIRECTOR — KURODA CAMPAIGN"
     }
-  ],
-
-  footerMetrics: [
-    { code: "01", value: "24H", label: "REPLY TIME" },
-    { code: "02", value: "02", label: "REVISION ROUNDS" },
-    { code: "03", value: "98%", label: "ON-TIME DELIVERY" },
-    { code: "04", value: "48H", label: "FIRST CUT" }
   ]
 };

@@ -12,8 +12,7 @@
     services,
     credits,
     rates,
-    testimonials,
-    footerMetrics
+    testimonials
   } = data;
 
   const qs = (s) => document.querySelector(s);
@@ -687,18 +686,7 @@
     } catch {}
   });
 
-  // Footer Metrics & Social Icons
-  qs("#footer-metrics-strip").innerHTML = footerMetrics
-    .map(
-      (m) => `
-      <div class="metric-cell">
-        <span>${m.code}</span>
-        <strong>${m.value}</strong>
-        <p>${m.label}</p>
-      </div>`
-    )
-    .join("");
-
+  // Footer Social Icons
   qs("#footer-social-icons").innerHTML = editor.socials
     .map(
       (s) =>
