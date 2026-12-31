@@ -54,13 +54,6 @@ window.PORTFOLIO_DATA = {
     "Framehouse Pictures"
   ],
 
-  metrics: [
-    { index: "01", value: 140, suffix: "+", label: "PROJECTS DELIVERED" },
-    { index: "02", value: 48, suffix: "M+", label: "VIEWS GENERATED" },
-    { index: "03", value: 5, suffix: "+", label: "YEARS EDITING" },
-    { index: "04", value: 48, suffix: "H", label: "AVG TURNAROUND" }
-  ],
-
   // Centered 9:16 Showcase Sections (6 rounded cards each)
   workSections: [
     {

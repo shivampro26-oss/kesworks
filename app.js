@@ -6,7 +6,6 @@
     editor,
     heroServices,
     clients,
-    metrics,
     workSections,
     shortFormReels,
     services,
@@ -312,22 +311,11 @@
   });
 
   // ---------------------------------------------------------
-  // (02) Clients Marquee & Count-up Metrics
+  // (02) Clients Marquee
   // ---------------------------------------------------------
   const doubledClients = [...clients, ...clients];
   qs("#marquee-track").innerHTML = doubledClients
     .map((name) => `<div class="client-logo-card">${name}</div>`)
-    .join("");
-
-  qs("#metrics-grid").innerHTML = metrics
-    .map(
-      (m) => `
-      <div class="metric-cell" data-scroll-reveal>
-        <span>${m.index}</span>
-        <strong class="count-num" data-target="${m.value}" data-suffix="${m.suffix}">0${m.suffix}</strong>
-        <p>${m.label}</p>
-      </div>`
-    )
     .join("");
 
   // ---------------------------------------------------------

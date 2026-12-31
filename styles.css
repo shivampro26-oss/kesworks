@@ -669,49 +669,6 @@ a {
   color: rgba(244, 244, 246, 0.78);
 }
 
-.ruler-ticks {
-  height: 14px;
-  margin-bottom: 1.5rem;
-  border-top: 1px solid var(--border);
-  background-image: repeating-linear-gradient(
-    90deg,
-    rgba(255, 255, 255, 0.2) 0 1px,
-    transparent 1px 28px
-  );
-  background-size: 100% 6px;
-  background-repeat: no-repeat;
-}
-
-.metrics-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1.5rem;
-}
-
-.metric-cell span {
-  display: block;
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  color: var(--ink-dim);
-  margin-bottom: 0.6rem;
-}
-
-.metric-cell strong {
-  display: block;
-  font-size: clamp(2.1rem, 4vw, 3.2rem);
-  font-weight: 500;
-  letter-spacing: -0.03em;
-  line-height: 1;
-  margin-bottom: 0.45rem;
-}
-
-.metric-cell p {
-  margin: 0;
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  color: var(--ink-muted);
-}
-
 /* 03 · SHORT-FORM REELS */
 .short-form-track {
   position: relative;
@@ -2163,7 +2120,6 @@ body.has-spotlight .floating-dock {
   .reel-card-9x16 { border-radius: 18px; }
   .hero-center-row { flex-direction: column; align-items: flex-start; }
   .hero-right-col { align-items: flex-start; text-align: left; }
-  .metrics-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .floating-dock { left: 14px; bottom: 14px; }
   .nle-grid-overlay { grid-template-columns: repeat(2, 1fr); }
   .nle-grid-overlay .nle-col:nth-child(n+3) { display: none; }
