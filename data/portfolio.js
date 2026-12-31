@@ -101,15 +101,15 @@ window.PORTFOLIO_DATA = {
         },
         {
           id: "th-4",
-          title: "Founder Story — Part 01",
-          client: "Northstar Originals",
-          duration: "0:54",
+          title: "Studio Founder Clip",
+          client: "Talking Head",
+          duration: "0:33",
           aspect: "9:16",
-          fps: "24 fps",
-          poster: "./assets/cut-musicvideo.jpg",
-          videoUrl: "",
-          summary: "Bold dramatic lighting matched to rhythmic dialogue cuts and subtle captions.",
-          craftNotes: "Balanced vocal EQ at -14 LUFS for mobile speakers."
+          fps: "30 fps",
+          poster: "./assets/posters/th-new-edit.jpg",
+          videoUrl: "./videos/talking-head/new%20edit%20for%20portfolio.mp4",
+          summary: "Clean white-studio talking-head edit paced for founder authority and retention.",
+          craftNotes: "Tight vocal cuts, subtle grading, and modern vertical framing."
         },
         {
           id: "th-5",
