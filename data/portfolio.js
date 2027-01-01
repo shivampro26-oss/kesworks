@@ -399,37 +399,6 @@ window.PORTFOLIO_DATA = {
     { role: "PACING", person: "Still Shiv" }
   ],
 
-  // (07) RATES
-  rates: [
-    {
-      code: "01",
-      name: "One Cut",
-      desc: "A single talking-head video, real estate tour, or brand film — edited, sound-mixed, and graded.",
-      meta: "RUNTIME 01:00 – 15:00",
-      priceLabel: "FROM",
-      price: "$350",
-      formatValue: "Talking Head / YouTube"
-    },
-    {
-      code: "02",
-      name: "Monthly Retainer",
-      desc: "Dedicated monthly slate: 4 long-form cuts plus 8 vertical reels with priority 48h turnaround.",
-      meta: "SLATE — 12 CUTS / MONTH",
-      priceLabel: "FROM · MONTHLY",
-      price: "$2,200",
-      formatValue: "Short-Form Retainer"
-    },
-    {
-      code: "03",
-      name: "Real Estate Day Pack",
-      desc: "Full property walkthrough master (16:9) plus 2 vertical Reels cutdowns ready for listings & ads.",
-      meta: "DELIVERY — 48–72 HRS",
-      priceLabel: "PER PROPERTY",
-      price: "$450",
-      formatValue: "Real Estate Walkthrough"
-    }
-  ],
-
   // (08) CLIENT REVIEWS
   testimonials: [
     {

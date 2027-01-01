@@ -10,7 +10,6 @@
     shortFormReels,
     services,
     credits,
-    rates,
     testimonials
   } = data;
 
@@ -555,35 +554,7 @@
     )
     .join("");
 
-  // ---------------------------------------------------------
-  // (06) Rates
-  // ---------------------------------------------------------
   const projectSelect = qs("#project-type");
-  qs("#rates-list").innerHTML = rates
-    .map(
-      (r) => `
-      <div class="rate-row" data-scroll-reveal>
-        <div class="rate-code">${r.code}</div>
-        <div class="rate-info">
-          <h3>${r.name}</h3>
-          <p>${r.desc}</p>
-          <span>${r.meta}</span>
-        </div>
-        <div class="rate-price">
-          <span>${r.priceLabel}</span>
-          <strong>${r.price}</strong>
-        </div>
-        <button type="button" class="rate-book-btn" data-format="${r.formatValue}">BOOK →</button>
-      </div>`
-    )
-    .join("");
-
-  qsa(".rate-book-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      projectSelect.value = btn.dataset.format;
-      qs("#book").scrollIntoView({ behavior: prefersReduced ? "auto" : "smooth" });
-    });
-  });
 
   // ---------------------------------------------------------
   // (07) Reviews Carousel
