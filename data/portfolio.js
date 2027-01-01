@@ -397,27 +397,5 @@ window.PORTFOLIO_DATA = {
     { role: "TITLES", person: "Shiv Procha" },
     { role: "MOTION", person: "Shiv Procha" },
     { role: "PACING", person: "Still Shiv" }
-  ],
-
-  // (08) CLIENT REVIEWS
-  testimonials: [
-    {
-      quote:
-        "Our talking-head retention jumped immediately once Shiv rebuilt our openers and B-roll pacing. Every cut earns its second.",
-      author: "Kabir Malhotra",
-      role: "FOUNDER — NORTHSTAR ORIGINALS"
-    },
-    {
-      quote:
-        "Our luxury property walkthroughs finally feel editorial instead of generic slideshow tours. Delivered 16:9 and Reels ahead of launch.",
-      author: "Tara Deshmukh",
-      role: "PARTNER — SKYLINE ESTATES"
-    },
-    {
-      quote:
-        "Rare combination of taste, speed, and sound discipline. Sent raw rushes Tuesday night and screened a locked cut Thursday morning.",
-      author: "Rohan Kapoor",
-      role: "DIRECTOR — KURODA CAMPAIGN"
-    }
   ]
 };

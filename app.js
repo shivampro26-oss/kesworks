@@ -9,8 +9,7 @@
     workSections,
     shortFormReels,
     services,
-    credits,
-    testimonials
+    credits
   } = data;
 
   const qs = (s) => document.querySelector(s);
@@ -557,28 +556,7 @@
   const projectSelect = qs("#project-type");
 
   // ---------------------------------------------------------
-  // (07) Reviews Carousel
-  // ---------------------------------------------------------
-  let reviewIdx = 0;
-  function renderReview() {
-    const rev = testimonials[reviewIdx];
-    qs("#review-quote").textContent = `“${rev.quote}”`;
-    qs("#review-author").textContent = rev.author;
-    qs("#review-role").textContent = rev.role;
-    qs("#review-counter").textContent = `0${reviewIdx + 1} / 0${testimonials.length}`;
-  }
-  qs("#review-prev").addEventListener("click", () => {
-    reviewIdx = (reviewIdx - 1 + testimonials.length) % testimonials.length;
-    renderReview();
-  });
-  qs("#review-next").addEventListener("click", () => {
-    reviewIdx = (reviewIdx + 1) % testimonials.length;
-    renderReview();
-  });
-  renderReview();
-
-  // ---------------------------------------------------------
-  // (08) Booking Slots & Brief Form
+  // (07) Booking Slots & Brief Form
   // ---------------------------------------------------------
   const dotsHtml = Array.from({ length: editor.slotsTotal }, (_, i) => {
     const filled = i < editor.slotsTotal - editor.slotsRemaining;
