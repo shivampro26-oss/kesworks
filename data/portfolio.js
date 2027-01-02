@@ -113,15 +113,15 @@ window.PORTFOLIO_DATA = {
         },
         {
           id: "th-5",
-          title: "Scaling Content Systems",
-          client: "Growth Lab",
-          duration: "0:39",
+          title: "Emerald — Editors & Clients",
+          client: "Talking Head",
+          duration: "0:26",
           aspect: "9:16",
           fps: "30 fps",
-          poster: "./assets/cut-brandfilm.jpg",
-          videoUrl: "",
-          summary: "Fast architectural visual metaphors reinforcing each spoken framework point.",
-          craftNotes: "Subtle punch-in cadence every 4–5 seconds."
+          poster: "./assets/posters/th-emerald.jpg",
+          videoUrl: "./videos/talking-head/TalkingHead27_EMERALD_FINAL.mp4",
+          summary: "Emerald-toned talking-head edit with bold display hooks and crisp cyan serif accents.",
+          craftNotes: "Tight dialogue cuts, balanced studio lighting, and retention-driven typography."
         },
         {
           id: "th-6",
@@ -158,15 +158,15 @@ window.PORTFOLIO_DATA = {
         },
         {
           id: "re-2",
-          title: "Craftsmanship & Interiors",
-          client: "Atelier Homes",
-          duration: "0:44",
+          title: "$1.3M Home Listing Reel",
+          client: "Real Estate",
+          duration: "0:14",
           aspect: "9:16",
           fps: "24 fps",
-          poster: "./assets/cut-documentary.jpg",
-          videoUrl: "",
-          summary: "Texture-driven interior story highlighting handmade stone, clay, and timber.",
-          craftNotes: "Natural window highlight recovery inside Resolve."
+          poster: "./assets/posters/re-portfolic-dig.jpg",
+          videoUrl: "./videos/real-estate/portfolic%20dig%20dig.mp4",
+          summary: "Punchy luxury listing tour with bold behind-subject price callout and smooth interior cuts.",
+          craftNotes: "Clean realtor cutout masking, warm interior balancing, and crisp 24fps pacing."
         },
         {
           id: "re-3",
