@@ -378,7 +378,7 @@ window.PORTFOLIO_DATA = {
       title: "Short-form Reels",
       detail:
         "9:16 retention cuts for Instagram, Shorts, and TikTok — engineered frame by frame for thumb-stop openers and clean typography.",
-      poster: "./assets/cut-musicvideo.jpg"
+      poster: "./assets/service-short-form.jpg"
     },
     {
       code: "04",
