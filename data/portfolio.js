@@ -385,7 +385,7 @@ window.PORTFOLIO_DATA = {
       title: "Colour Grade & Motion",
       detail:
         "Log footage graded in DaVinci Resolve alongside custom lower-thirds, kinetic titles, and broadcast loudness audio mastering.",
-      poster: "./assets/hero-suite.jpg"
+      poster: "./assets/service-colour-grade.jpg"
     }
   ],
 
