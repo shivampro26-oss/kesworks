@@ -371,7 +371,7 @@ window.PORTFOLIO_DATA = {
       title: "Real Estate Walkthroughs",
       detail:
         "Luxury residential and architectural tours paced with smooth gimbal speed ramps, natural daylight grading, and spatial room sound.",
-      poster: "./assets/cut-brandfilm.jpg"
+      poster: "./assets/service-real-estate.jpg"
     },
     {
       code: "03",
