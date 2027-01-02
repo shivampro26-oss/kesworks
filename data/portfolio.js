@@ -364,7 +364,7 @@ window.PORTFOLIO_DATA = {
       title: "Talking Head & YouTube",
       detail:
         "Creator essays, podcasts, and founder channels structured around strong 15-second hooks, J/L-cuts, and clean visual B-roll.",
-      poster: "./assets/cut-documentary.jpg"
+      poster: "./assets/service-talking-head.jpg"
     },
     {
       code: "02",
